@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dylan Vera — Desarrollador de Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-logo">~/dylan-vera</span>
+  <ul class="nav-links">
+    <li><a href="#perfil">perfil</a></li>
+    <li><a href="#experiencia">experiencia</a></li>
+    <li><a href="#proyectos">proyectos</a></li>
+    <li><a href="#habilidades">habilidades</a></li>
+    <li><a href="#hobbies">hobbies</a></li>
+    <li><a href="#contacto">contacto</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="inicio">
+  <div class="grid-bg"></div>
+  <div class="glow-orb"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <span class="role-tag">// SENA · ADSO · Séptimo Trimestre</span>
+      <h1>Dylan<br/><span>Vera</span></h1>
+      <p>Aprendiz de Análisis y Desarrollo de Software con enfoque en crear soluciones tecnológicas que impacten positivamente en las personas. Curioso, comprometido y con hambre de crecer.</p>
+      <div class="hero-cta">
+        <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+        <a href="https://github.com/Engineer-DylanV" target="_blank" class="btn-ghost">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="terminal">
+      <div class="term-bar">
+        <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
+        <span class="term-title">bash — dylan@dev</span>
+      </div>
+      <div class="term-body" id="terminalBody">
+        <span class="term-line"><span class="term-prompt">❯ </span><span class="term-cmd">cat perfil.json</span></span>
+        <span class="term-line term-out">{</span>
+        <span class="term-line term-out">&nbsp;&nbsp;<span class="term-key">"nombre"</span>: <span class="term-val">"Dylan Vera"</span>,</span>
+        <span class="term-line term-out">&nbsp;&nbsp;<span class="term-key">"rol"</span>: <span class="term-val">"Desarrollador Full Stack Jr"</span>,</span>
+        <span class="term-line term-out">&nbsp;&nbsp;<span class="term-key">"ciudad"</span>: <span class="term-val">"Bogotá, Colombia"</span>,</span>
+        <span class="term-line term-out">&nbsp;&nbsp;<span class="term-key">"stack"</span>: [</span>
+        <span class="term-line term-out">&nbsp;&nbsp;&nbsp;&nbsp;<span class="term-val">"HTML"</span>, <span class="term-val">"CSS"</span>, <span class="term-val">"JavaScript"</span>,</span>
+        <span class="term-line term-out">&nbsp;&nbsp;&nbsp;&nbsp;<span class="term-val">"Python"</span>, <span class="term-val">"Git"</span></span>
+        <span class="term-line term-out">&nbsp;&nbsp;],</span>
+        <span class="term-line term-out">&nbsp;&nbsp;<span class="term-key">"disponible"</span>: <span class="term-val" style="color:#00FF88">true</span></span>
+        <span class="term-line term-out">}</span>
+        <span class="term-line" style="margin-top:0.5rem"><span class="term-prompt">❯ </span><span class="cursor"></span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PERFIL PROFESIONAL -->
+<section id="perfil">
+  <div class="container">
+    <p class="section-label">// 01. sobre mí</p>
+    <h2 class="section-title">Perfil Profesional</h2>
+    <div class="section-line"></div>
+    <div class="perfil-grid">
+      <div class="perfil-text">
+        <p>Soy Dylan Vera, aprendiz del SENA en el programa <strong>Análisis y Desarrollo de Software</strong> en la sede CMTC. Me apasiona transformar ideas en código funcional y construir herramientas que resuelvan problemas reales.</p>
+        <p>Me destaco por mi comunicación clara, carisma natural y capacidad de trabajar en equipo. Soy puntual, comprometido y siempre estoy buscando mejorar — tanto en lo técnico como en lo personal.</p>
+        <p>Con experiencia práctica en entornos de servicio y administración, entiendo la importancia de la tecnología como puente entre los negocios y las personas.</p>
+      </div>
+      <div class="aspiration-card">
+        <h3>🎯 ¿Dónde me veo al finalizar el tecnólogo?</h3>
+        <div class="goal-item">
+          <span class="goal-icon">▸</span>
+          <p>Trabajando como <strong>Desarrollador Full Stack Junior</strong> en una empresa tecnológica o startup colombiana, contribuyendo a productos web escalables.</p>
+        </div>
+        <div class="goal-item">
+          <span class="goal-icon">▸</span>
+          <p>Dominando frameworks modernos como <strong>React y Node.js</strong>, con sólidos fundamentos en bases de datos SQL y NoSQL.</p>
+        </div>
+        <div class="goal-item">
+          <span class="goal-icon">▸</span>
+          <p>Liderando proyectos de equipo, aplicando metodologías ágiles (Scrum) y buenas prácticas de <strong>clean code</strong>.</p>
+        </div>
+        <div class="goal-item">
+          <span class="goal-icon">▸</span>
+          <p>Contribuyendo a proyectos <strong>open source</strong> y construyendo un portafolio sólido en GitHub.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCIA -->
+<section id="experiencia">
+  <div class="container">
+    <p class="section-label">// 02. trayectoria</p>
+    <h2 class="section-title">Experiencia Laboral</h2>
+    <div class="section-line"></div>
+    <div class="timeline">
+      <div class="t-item">
+        <div class="t-year">2025 — Presente</div>
+        <div class="t-role">Asistente Administrativo</div>
+        <div class="t-company">Gimnasio · Bogotá, Colombia</div>
+        <ul class="t-tasks">
+          <li>Administré el sistema de entrada/salida de clientes, compras de mercancía y venta de productos y membresías.</li>
+          <li>Asistí a usuarios en sus rutinas de ejercicio, fortaleciendo mis habilidades de atención al cliente.</li>
+          <li>Gestioné inventario y reportes de caja, aplicando herramientas digitales de organización.</li>
+        </ul>
+      </div>
+      <div class="t-item">
+        <div class="t-year">2024</div>
+        <div class="t-role">Bartender & Auxiliar de Ventas</div>
+        <div class="t-company">Billar · Bogotá, Colombia</div>
+        <ul class="t-tasks">
+          <li>Administré el negocio mediante un sistema de ventas e inventario, garantizando el control de ingresos.</li>
+          <li>Colaboré en la organización del inventario y la relación con proveedores, aprendiendo gestión comercial básica.</li>
+          <li>Desarrollé habilidades de servicio al cliente en entornos de alta presión y concurrencia.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="proyectos">
+  <div class="container">
+    <p class="section-label">// 03. portafolio</p>
+    <h2 class="section-title">Proyectos</h2>
+    <div class="section-line"></div>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="proj-header">
+          <span class="proj-icon">🌐</span>
+          <a href="https://github.com/Engineer-DylanV" target="_blank" class="proj-link">github ↗</a>
+        </div>
+        <h3>Sistema de Gestión de Inventario</h3>
+        <p>Aplicación web para administrar inventario y ventas, desarrollada durante la experiencia laboral en el billar. Control de stock, registros de venta y reportes básicos.</p>
+        <div class="proj-tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="proj-header">
+          <span class="proj-icon">🏋️</span>
+          <a href="https://github.com/Engineer-DylanV" target="_blank" class="proj-link">github ↗</a>
+        </div>
+        <h3>App de Membresías Gym</h3>
+        <p>Sistema de registro y seguimiento de membresías para el gimnasio donde trabajé. Gestión de clientes, vencimientos y pagos con interfaz simple e intuitiva.</p>
+        <div class="proj-tags">
+          <span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">CSS</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="proj-header">
+          <span class="proj-icon">🐍</span>
+          <a href="https://github.com/Engineer-DylanV" target="_blank" class="proj-link">github ↗</a>
+        </div>
+        <h3>Ejercicios Python — Cisco Academy</h3>
+        <p>Colección de scripts y soluciones de los cursos Fundamentos de Python 1, JavaScript Essentials 1 y 2 de Cisco Networking Academy.</p>
+        <div class="proj-tags">
+          <span class="tag">Python</span><span class="tag">Algoritmos</span><span class="tag">Lógica</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="proj-header">
+          <span class="proj-icon">📄</span>
+          <a href="#" class="proj-link">SENA ↗</a>
+        </div>
+        <h3>Proyectos Formativos SENA</h3>
+        <p>Desarrollos realizados durante el tecnólogo en ADSO: análisis de requerimientos, diagramas UML, prototipos de aplicaciones y documentación técnica.</p>
+        <div class="proj-tags">
+          <span class="tag">UML</span><span class="tag">HTML</span><span class="tag">JS</span><span class="tag">Python</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HABILIDADES -->
+<section id="habilidades">
+  <div class="container">
+    <p class="section-label">// 04. competencias</p>
+    <h2 class="section-title">Habilidades de Programación JUNIOR</h2>
+    <div class="section-line"></div>
+    <div class="skills-grid">
+      <div>
+        <div class="skills-block">
+          <h3>💻 <span>Software</span></h3>
+          <div class="skill-item">
+            <div class="skill-label"><span class="skill-name">HTML / CSS</span><span class="skill-pct">5 Meses</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:68%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span class="skill-name">JavaScript</span><span class="skill-pct">8 Meses</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span class="skill-name">Python</span><span class="skill-pct">1 Mes</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:54%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span class="skill-name">Git / GitHub</span><span class="skill-pct">3 Meses</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span class="skill-name">MySQL Workbench</span><span class="skill-pct">6 Meses</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+          </div>
+        </div>
+        <br/>
+        <div class="skills-block">
+          <h3>⚙️ <span>Materias Transversales</span></h3>
+          <div class="skill-item">
+            <div class="skill-label"><span class="skill-name">Ingles</span><span class="skill-pct">2 Meses</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:55%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span class="skill-name">Derechos Fundamentales</span><span class="skill-pct">5 Meses</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:50%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span class="skill-name"></span>FrontEND UI/UX <span class="skill-pct">4 Meses</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:60%"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="skills-block">
+        <h3>🧠 <span>Habilidades Blandas & Laborales</span></h3>
+        <div class="soft-pills">
+          <span class="soft-pill"><span class="pill-icon">🤝</span> Trabajo en equipo</span>
+          <span class="soft-pill"><span class="pill-icon">💬</span> Comunicación efectiva</span>
+          <span class="soft-pill"><span class="pill-icon">🎯</span> Liderazgo</span>
+          <span class="soft-pill"><span class="pill-icon">🧘</span> Gestión del estrés</span>
+          <span class="soft-pill"><span class="pill-icon">⏰</span> Puntualidad</span>
+          <span class="soft-pill"><span class="pill-icon">💡</span> Innovar y crear</span>
+          <span class="soft-pill"><span class="pill-icon">🔄</span> Adaptabilidad</span>
+          <span class="soft-pill"><span class="pill-icon">📋</span> Responsabilidad</span>
+          <span class="soft-pill"><span class="pill-icon">🌱</span> Aprendizaje continuo</span>
+          <span class="soft-pill"><span class="pill-icon">🤩</span> Carisma</span>
+          <span class="soft-pill"><span class="pill-icon">🧩</span> Resolución de problemas</span>
+          <span class="soft-pill"><span class="pill-icon">🗂️</span> Gestión administrativa</span>
+        </div>
+        <br/>
+        <div class="skills-block">
+          <h3>🌍 <span>Idiomas</span></h3>
+          <div class="skill-item">
+            <div class="skill-label"><span class="skill-name">Español</span><span class="skill-pct">Nativo</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:100%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span class="skill-name">Inglés</span><span class="skill-pct">Intermedio (B1)</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="width:50%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCACIÓN -->
+<section id="educacion">
+  <div class="container">
+    <p class="section-label">// 05. formación</p>
+    <h2 class="section-title">Educación & Certificaciones</h2>
+    <div class="section-line"></div>
+    <div class="edu-grid">
+      <div class="edu-card" style="border-color:rgba(0,255,136,0.2);">
+        <div class="edu-year">En curso · 2024–2026</div>
+        <h4>Tecnólogo en Análisis y Desarrollo de Software</h4>
+        <div class="edu-inst">SENA · Sede CMTC · Bogotá</div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-year">2024</div>
+        <h4>Técnico en Asistencia Administrativa</h4>
+        <div class="edu-inst">SENA · Bogotá</div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-year">2024</div>
+        <h4>Bachiller Académico</h4>
+        <div class="edu-inst">Instituto San Francisco · Bogotá</div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-year">2025</div>
+        <h4>HTML Essentials</h4>
+        <div class="edu-inst">Cisco Networking Academy</div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-year">2026</div>
+        <h4>CSS Essentials</h4>
+        <div class="edu-inst">Cisco Networking Academy</div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-year">2026</div>
+        <h4>JavaScript Essentials 1 & 2</h4>
+        <div class="edu-inst">Cisco Networking Academy</div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-year">2026</div>
+        <h4>Fundamentos de Python 1</h4>
+        <div class="edu-inst">Cisco Networking Academy</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER PART 2 -->
+<div class="part-divider">
+  <p class="divider-label">✦ parte dos ✦</p>
+  <h2>Más allá del <span>código</span></h2>
+  <p>Quien soy fuera de la pantalla — hobbies, intereses y actividades que me hacen crecer como tecnólogo y como persona.</p>
+</div>
+
+<!-- HOBBIES -->
+<section id="hobbies">
+  <div class="container">
+    <p class="section-label">// 06. tiempo libre</p>
+    <h2 class="section-title">Actividades & Hobbies</h2>
+    <div class="section-line"></div>
+    <div class="hobbies-grid">
+      <div class="hobby-card">
+        <span class="hobby-emoji">🎮</span>
+        <h3>Gaming & Diseño de Mundos</h3>
+        <p>Explorar videojuegos no es solo entretenimiento: analizo mecánicas, interfaces y la experiencia de usuario. El gaming me enseña sobre lógica, estrategia y diseño de interacción.</p>
+      </div>
+      <div class="hobby-card">
+        <span class="hobby-emoji">🏋️</span>
+        <h3>La cocina y Culinaria</h3>
+        <p>La cocina es uno de mis espacios favoritos para crear y experimentar. Me encanta combinar ingredientes, descubrir nuevos sabores y preparar recetas que puedan disfrutar otras personas. </p>
+      </div>
+      <div class="hobby-card">
+        <span class="hobby-emoji">📚</span>
+        <h3>Aprendizaje Autodidacta</h3>
+        <p>Plataformas como YouTube, freeCodeCamp y Cisco Academy son mi segunda escuela. Siempre hay un tutorial nuevo, un framework que explorar o un proyecto paralelo en mente.</p>
+      </div>
+      <div class="hobby-card">
+        <span class="hobby-emoji">🎵</span>
+        <h3>Música & Concentración</h3>
+        <p>La música es mi compañera al programar. Desde lofi hasta electrónica, los ritmos me ayudan a mantener el flujo de trabajo y la concentración en proyectos largos.</p>
+      </div>
+      <div class="hobby-card">
+        <span class="hobby-emoji">🚴</span>
+        <h3>Explorar Bogotá</h3>
+        <p>Explorar la ciudad, sus barrios y espacios públicos me da perspectiva de cómo las personas interactúan con su entorno — una fuente de inspiración para diseñar mejores experiencias digitales.</p>
+      </div>
+      <div class="hobby-card">
+        <span class="hobby-emoji">🧑‍💻</span>
+        <h3>Proyectos Open Source</h3>
+        <p>En mi tiempo libre experimento con nuevas tecnologías, subo repositorios a GitHub y contribuyo a la comunidad dev en foros y discusiones técnicas. Aprender compartiendo.</p>
+        <a href="https://github.com/Engineer-DylanV" target="_blank" class="hobby-link">→ Ver mi GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="container">
+    <p class="section-label" style="text-align:center">// 07. hablemos</p>
+    <h2 class="section-title" style="text-align:center">Contacto</h2>
+    <div class="section-line" style="margin: 0 auto 3rem"></div>
+    <div class="contact-card">
+      <div class="contact-photo-wrap">
+        <img src="img/dylan-foto.png" alt="Foto de Dylan Vera" class="contact-photo" />
+      </div>
+      <p>¿Tienes una oportunidad de práctica, un proyecto interesante o simplemente quieres conectar? Estoy disponible y con ganas de crecer¡Escríbeme!</p>
+      <div class="contact-links">
+        <a href="mailto:dverapenuela@gmail.com" class="c-link">
+          <span class="c-icon">✉️</span> dverapenuela@gmail.com
+        </a>
+        <a href="tel:3219006140" class="c-link">
+          <span class="c-icon">📱</span> 321 900 6140
+        </a>
+        <a href="https://github.com/Engineer-DylanV" target="_blank" class="c-link">
+          <span class="c-icon">🐙</span> github.com/Engineer-DylanV
+        </a>
+        <a href="#" class="c-link">
+          <span class="c-icon">📍</span> Bogotá, Colombia
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Diseñado y construido por <span>Dylan Vera</span> · 2026 · Bogotá, Colombia</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
